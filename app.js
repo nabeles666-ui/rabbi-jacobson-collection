@@ -72,7 +72,7 @@ document.addEventListener('play', event => {
 
 Promise.all([
   fetch('lectures.json?v=20261109').then(response => { if (!response.ok) throw Error('Could not load curated index'); return response.json(); }),
-  fetch('g-raid4-likely/catalog.json?v=20261116videos').then(response => { if (!response.ok) throw Error('Could not load likely index'); return response.json(); })
+  fetch('g-raid4-likely/catalog.json?v=20261201dedup').then(response => { if (!response.ok) throw Error('Could not load likely index'); return response.json(); })
 ]).then(([curated, likely]) => {
   lectures = [...curated.map(item => ({...item, unverified: false})), ...likely.map(normalizeLikely)];
   renderVideos();
