@@ -24,3 +24,9 @@
 .video-status { min-height: 1.4em; color: var(--ink); font: .9rem/1.5 system-ui, sans-serif; }
 .video-card .resource-links { font-size: .9rem; line-height: 1.6; }
 @media (max-width: 760px) { .video-gallery { grid-template-columns: 1fr; } .video-cta { margin-left: 0; display: flex; width: fit-content; margin-top: 1rem; } }
+
+/* Transcript-based subject navigation and alternate titles. */
+.controls{grid-template-columns:minmax(240px,1.5fr) minmax(205px,1.2fr) minmax(120px,.7fr) minmax(130px,.8fr)}
+.controls label{min-width:0}.subject-intro{font-size:.94rem;max-width:730px;color:var(--muted);margin-top:0}.subject-label{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin:.25rem 0 .5rem!important}.subject-chip{display:inline-block;padding:.18rem .58rem;border-radius:.3rem;color:var(--ink);background:#e5eadd;font-size:.77rem;font-weight:700;line-height:1.55}.review-note{font-size:.72rem;color:#79541b}.archive-title{font-size:.8rem!important;color:var(--muted);overflow-wrap:anywhere;margin:.4rem 0 .5rem!important}.video-card .archive-title{line-height:1.5}.lecture>div{min-width:0}.lecture h3{overflow-wrap:anywhere}
+@media(max-width:950px){.controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:700px){.controls .subject-control{grid-column:1/-1}.controls label{min-width:0}.controls select{font-size:13px}.lecture h3{font-size:26px}}
