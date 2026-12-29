@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Rabbi Jacobson Collection — 261 Recordings</title>
   <meta name="description" content="Explore 261 curated and likely Rabbi Jacobson recordings, with playable media, summaries, and transcripts.">
-  <link rel="stylesheet" href="style.css?v=20261116videos">
+  <link rel="stylesheet" href="style.css?v=20261229subjects">
 </head>
 <body>
   <nav><a class="brand" href="#">THE JACOBSON COLLECTION</a><div><a href="#videos">Videos</a><a href="#collection">Audio</a><a href="#about">About</a></div></nav>
@@ -28,8 +28,10 @@
     <section id="videos" aria-labelledby="videoHeading"><div class="section-heading"><div><p class="eyebrow">WATCH RABBI JACOBSON</p><h2 id="videoHeading">Video recordings</h2></div><p><strong id="videoCount">5</strong> videos</p></div><p>Choose a recording and press Watch video. Loading may take a few seconds. Use the full-screen control for a larger view.</p><div id="videoGallery" class="video-gallery"></div></section>
     <section id="collection">
       <div class="section-heading"><div><p class="eyebrow">THE LISTENING LIBRARY</p><h2>Audio recordings.</h2></div><p id="count" aria-live="polite">261 recordings</p></div>
+      <p class="subject-intro">Choose a subject or search by book, tractate, topic or original filename. Descriptive titles are based on available recordings and source labels; uncertain topics are marked for review.</p>
       <div class="controls">
-        <label>Search titles, summaries, transcripts, or filenames<input id="search" type="search" placeholder="Try humility, Purim, prayer…" autocomplete="off"></label>
+        <label>Search subjects, titles, summaries, transcripts or filenames<input id="search" type="search" placeholder="Try Mesillat Yesharim, Chovot Halevavot, Niddah…" autocomplete="off"></label>
+        <label class="subject-control">Study subject<select id="category"><option value="all">All subjects</option></select></label>
         <label>Recording group<select id="year"><option value="all">All recordings</option><option value="likely">Likely ?</option><option>2012</option><option>2014</option><option>2015</option><option value="undated">Undated</option></select></label>
         <label>Order<select id="sort"><option value="original">Collection order</option><option value="title">Title A–Z</option><option value="short">Shortest first</option><option value="new">Newest dated first</option></select></label>
       </div>
@@ -42,12 +44,13 @@
       <div>
         <p>The original 54 curated lectures now appear alongside 207 newly grouped recordings. Every recording is playable directly in this library.</p>
         <p>A “?” means the Jacobson attribution is likely from filename or folder context but has not been human verified. Transcripts and summaries are automated and may contain errors, especially in Hebrew, Aramaic, Yiddish, names, or overlapping speech.</p>
+        <p>Descriptive study titles and subjects have been added from the available transcripts, summaries and original folder labels. These are suggested teaching titles, not independently verified source attributions. Mesillat Yesharim (Path of the Just), Chovot Halevavot (Duties of the Heart), and Shaarei Teshuvah are kept distinct. Original filenames and earlier titles are shown alongside the suggested titles.</p>
         <p>Exact duplicate media files are represented once. Original source files remain unchanged.</p>
         <a href="Jacobson-Complete-Transcripts.txt" download>Download the 54 curated transcripts ↓</a>
       </div>
     </section>
   </main>
   <footer><span>THE RABBI JACOBSON COLLECTION</span><a href="#">Return to top ↑</a></footer>
-  <script src="app.js?v=20261201dedup"></script>
+  <script src="app.js?v=20261229subjects"></script>
 </body>
 </html>
